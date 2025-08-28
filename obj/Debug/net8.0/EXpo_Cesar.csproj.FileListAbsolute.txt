@@ -1,0 +1,14 @@
+C:\Users\Pupu\Documents\semestre 6\Cesar\EXpo_Cesar\bin\Debug\net8.0\EXpo_Cesar.exe
+C:\Users\Pupu\Documents\semestre 6\Cesar\EXpo_Cesar\bin\Debug\net8.0\EXpo_Cesar.deps.json
+C:\Users\Pupu\Documents\semestre 6\Cesar\EXpo_Cesar\bin\Debug\net8.0\EXpo_Cesar.runtimeconfig.json
+C:\Users\Pupu\Documents\semestre 6\Cesar\EXpo_Cesar\bin\Debug\net8.0\EXpo_Cesar.dll
+C:\Users\Pupu\Documents\semestre 6\Cesar\EXpo_Cesar\bin\Debug\net8.0\EXpo_Cesar.pdb
+C:\Users\Pupu\Documents\semestre 6\Cesar\EXpo_Cesar\obj\Debug\net8.0\EXpo_Cesar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pupu\Documents\semestre 6\Cesar\EXpo_Cesar\obj\Debug\net8.0\EXpo_Cesar.AssemblyInfoInputs.cache
+C:\Users\Pupu\Documents\semestre 6\Cesar\EXpo_Cesar\obj\Debug\net8.0\EXpo_Cesar.AssemblyInfo.cs
+C:\Users\Pupu\Documents\semestre 6\Cesar\EXpo_Cesar\obj\Debug\net8.0\EXpo_Cesar.csproj.CoreCompileInputs.cache
+C:\Users\Pupu\Documents\semestre 6\Cesar\EXpo_Cesar\obj\Debug\net8.0\EXpo_Cesar.dll
+C:\Users\Pupu\Documents\semestre 6\Cesar\EXpo_Cesar\obj\Debug\net8.0\refint\EXpo_Cesar.dll
+C:\Users\Pupu\Documents\semestre 6\Cesar\EXpo_Cesar\obj\Debug\net8.0\EXpo_Cesar.pdb
+C:\Users\Pupu\Documents\semestre 6\Cesar\EXpo_Cesar\obj\Debug\net8.0\EXpo_Cesar.genruntimeconfig.cache
+C:\Users\Pupu\Documents\semestre 6\Cesar\EXpo_Cesar\obj\Debug\net8.0\ref\EXpo_Cesar.dll
